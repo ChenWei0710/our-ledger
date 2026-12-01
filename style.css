@@ -1,0 +1,44 @@
+:root {
+  --bg: #fff8f2;
+  --card: #ffffff;
+  --ink: #2b2118;
+  --sub: #6b5a4c;
+  --accent: #e8742a;
+  --line: #f0e2d6;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17120e;
+    --card: #221b16;
+    --ink: #f4ebe3;
+    --sub: #bba796;
+    --accent: #ff9a55;
+    --line: #3a2e25;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 2rem; line-height: 1.3; margin: 0 0 8px; }
+h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+a { color: var(--accent); }
+ul { padding-left: 1.3em; }
+li { margin: 4px 0; }
+.meta, .back { color: var(--sub); font-size: .9rem; }
+.back a { text-decoration: none; }
+.hero { text-align: center; padding: 24px 0 8px; }
+.logo { font-size: 64px; line-height: 1; }
+.tagline { color: var(--sub); font-size: 1.1rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 24px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.card h2 { margin: 0 0 4px; font-size: 1.05rem; }
+.card p { margin: 0; color: var(--sub); }
+details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0; }
+summary { cursor: pointer; font-weight: 600; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: var(--sub); font-size: .9rem; }

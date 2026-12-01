@@ -33,7 +33,7 @@ li { margin: 4px 0; }
 .meta, .back { color: var(--sub); font-size: .9rem; }
 .back a { text-decoration: none; }
 .hero { text-align: center; padding: 24px 0 8px; }
-.logo { font-size: 64px; line-height: 1; }
+.logo { width: 128px; height: 128px; border-radius: 28px; display: block; margin: 0 auto; }
 .tagline { color: var(--sub); font-size: 1.1rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 24px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
